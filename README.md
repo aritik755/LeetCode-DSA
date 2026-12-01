@@ -196,6 +196,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/aritik755/LeetCode-DSA/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aritik755/LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/aritik755/LeetCode-DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/aritik755/LeetCode-DSA/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3945-digit-frequency-score](https://github.com/aritik755/LeetCode-DSA/tree/master/3945-digit-frequency-score) |
 ## Math
 |  |
@@ -297,6 +298,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [2053-kth-distinct-string-in-an-array](https://github.com/aritik755/LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/aritik755/LeetCode-DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/aritik755/LeetCode-DSA/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/aritik755/LeetCode-DSA/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3978-unique-middle-element](https://github.com/aritik755/LeetCode-DSA/tree/master/3978-unique-middle-element) |
 ## String
 |  |
@@ -329,6 +331,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [2678-number-of-senior-citizens](https://github.com/aritik755/LeetCode-DSA/tree/master/2678-number-of-senior-citizens) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/aritik755/LeetCode-DSA/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2942-find-words-containing-character](https://github.com/aritik755/LeetCode-DSA/tree/master/2942-find-words-containing-character) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/aritik755/LeetCode-DSA/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3894-traffic-signal-color](https://github.com/aritik755/LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
