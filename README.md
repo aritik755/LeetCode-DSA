@@ -182,6 +182,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/aritik755/LeetCode-DSA/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/aritik755/LeetCode-DSA/tree/master/0012-integer-to-roman) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/aritik755/LeetCode-DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/aritik755/LeetCode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/aritik755/LeetCode-DSA/tree/master/0141-linked-list-cycle) |
@@ -209,6 +210,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | ------- |
 | [0007-reverse-integer](https://github.com/aritik755/LeetCode-DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/aritik755/LeetCode-DSA/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/aritik755/LeetCode-DSA/tree/master/0012-integer-to-roman) |
 | [0050-powx-n](https://github.com/aritik755/LeetCode-DSA/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/aritik755/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/aritik755/LeetCode-DSA/tree/master/0231-power-of-two) |
@@ -309,6 +311,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/aritik755/LeetCode-DSA/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/aritik755/LeetCode-DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/aritik755/LeetCode-DSA/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/aritik755/LeetCode-DSA/tree/master/0058-length-of-last-word) |
