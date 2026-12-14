@@ -218,6 +218,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0009-palindrome-number](https://github.com/aritik755/LeetCode-DSA/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/aritik755/LeetCode-DSA/tree/master/0012-integer-to-roman) |
 | [0050-powx-n](https://github.com/aritik755/LeetCode-DSA/tree/master/0050-powx-n) |
+| [0067-add-binary](https://github.com/aritik755/LeetCode-DSA/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/aritik755/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/aritik755/LeetCode-DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/aritik755/LeetCode-DSA/tree/master/0268-missing-number) |
@@ -265,6 +266,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/aritik755/LeetCode-DSA/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/aritik755/LeetCode-DSA/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/aritik755/LeetCode-DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/aritik755/LeetCode-DSA/tree/master/0268-missing-number) |
@@ -322,6 +324,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0020-valid-parentheses](https://github.com/aritik755/LeetCode-DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/aritik755/LeetCode-DSA/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/aritik755/LeetCode-DSA/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/aritik755/LeetCode-DSA/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/aritik755/LeetCode-DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/aritik755/LeetCode-DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0179-largest-number](https://github.com/aritik755/LeetCode-DSA/tree/master/0179-largest-number) |
@@ -465,6 +468,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/aritik755/LeetCode-DSA/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/aritik755/LeetCode-DSA/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/aritik755/LeetCode-DSA/tree/master/0682-baseball-game) |
 | [1920-build-array-from-permutation](https://github.com/aritik755/LeetCode-DSA/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/aritik755/LeetCode-DSA/tree/master/1929-concatenation-of-array) |
