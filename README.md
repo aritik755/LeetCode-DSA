@@ -189,6 +189,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | ------- |
 | [0022-generate-parentheses](https://github.com/aritik755/LeetCode-DSA/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/aritik755/LeetCode-DSA/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/aritik755/LeetCode-DSA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aritik755/LeetCode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/aritik755/LeetCode-DSA/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/aritik755/LeetCode-DSA/tree/master/0509-fibonacci-number) |
@@ -232,6 +233,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0012-integer-to-roman](https://github.com/aritik755/LeetCode-DSA/tree/master/0012-integer-to-roman) |
 | [0050-powx-n](https://github.com/aritik755/LeetCode-DSA/tree/master/0050-powx-n) |
 | [0067-add-binary](https://github.com/aritik755/LeetCode-DSA/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/aritik755/LeetCode-DSA/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/aritik755/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/aritik755/LeetCode-DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/aritik755/LeetCode-DSA/tree/master/0268-missing-number) |
@@ -303,6 +305,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/aritik755/LeetCode-DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/aritik755/LeetCode-DSA/tree/master/0509-fibonacci-number) |
 ## Divide and Conquer
 |  |
