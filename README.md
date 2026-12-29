@@ -600,6 +600,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | ------- |
 | [0022-generate-parentheses](https://github.com/aritik755/LeetCode-DSA/tree/master/0022-generate-parentheses) |
 | [0051-n-queens](https://github.com/aritik755/LeetCode-DSA/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/aritik755/LeetCode-DSA/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/aritik755/LeetCode-DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/aritik755/LeetCode-DSA/tree/master/0090-subsets-ii) |
 | [0257-binary-tree-paths](https://github.com/aritik755/LeetCode-DSA/tree/master/0257-binary-tree-paths) |
@@ -823,4 +824,5 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/aritik755/LeetCode-DSA/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/aritik755/LeetCode-DSA/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
