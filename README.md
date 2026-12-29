@@ -12,6 +12,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0033-search-in-rotated-sorted-array](https://github.com/aritik755/LeetCode-DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aritik755/LeetCode-DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/aritik755/LeetCode-DSA/tree/master/0035-search-insert-position) |
+| [0051-n-queens](https://github.com/aritik755/LeetCode-DSA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/aritik755/LeetCode-DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/aritik755/LeetCode-DSA/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/aritik755/LeetCode-DSA/tree/master/0078-subsets) |
@@ -598,6 +599,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/aritik755/LeetCode-DSA/tree/master/0022-generate-parentheses) |
+| [0051-n-queens](https://github.com/aritik755/LeetCode-DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/aritik755/LeetCode-DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/aritik755/LeetCode-DSA/tree/master/0090-subsets-ii) |
 | [0257-binary-tree-paths](https://github.com/aritik755/LeetCode-DSA/tree/master/0257-binary-tree-paths) |
@@ -817,4 +819,8 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/aritik755/LeetCode-DSA/tree/master/1192-critical-connections-in-a-network) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/aritik755/LeetCode-DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
