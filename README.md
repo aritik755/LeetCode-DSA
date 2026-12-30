@@ -12,6 +12,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0033-search-in-rotated-sorted-array](https://github.com/aritik755/LeetCode-DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aritik755/LeetCode-DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/aritik755/LeetCode-DSA/tree/master/0035-search-insert-position) |
+| [0037-sudoku-solver](https://github.com/aritik755/LeetCode-DSA/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/aritik755/LeetCode-DSA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/aritik755/LeetCode-DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/aritik755/LeetCode-DSA/tree/master/0054-spiral-matrix) |
@@ -209,6 +210,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | ------- |
 | [0001-two-sum](https://github.com/aritik755/LeetCode-DSA/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/aritik755/LeetCode-DSA/tree/master/0012-integer-to-roman) |
+| [0037-sudoku-solver](https://github.com/aritik755/LeetCode-DSA/tree/master/0037-sudoku-solver) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/aritik755/LeetCode-DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/aritik755/LeetCode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/aritik755/LeetCode-DSA/tree/master/0138-copy-list-with-random-pointer) |
@@ -567,6 +569,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/aritik755/LeetCode-DSA/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/aritik755/LeetCode-DSA/tree/master/0054-spiral-matrix) |
 | [0200-number-of-islands](https://github.com/aritik755/LeetCode-DSA/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/aritik755/LeetCode-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -599,6 +602,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/aritik755/LeetCode-DSA/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/aritik755/LeetCode-DSA/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/aritik755/LeetCode-DSA/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/aritik755/LeetCode-DSA/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/aritik755/LeetCode-DSA/tree/master/0078-subsets) |
@@ -823,6 +827,11 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/aritik755/LeetCode-DSA/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/aritik755/LeetCode-DSA/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/aritik755/LeetCode-DSA/tree/master/0052-n-queens-ii) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/aritik755/LeetCode-DSA/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
