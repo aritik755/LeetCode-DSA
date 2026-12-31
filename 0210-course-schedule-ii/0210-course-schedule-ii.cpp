@@ -1,66 +1,49 @@
 class Solution {
 public:
-    bool isCycleDFS(int src, vector<bool> &vis, vector<bool> &recPath, vector<vector<int>>& edges){
+    bool isCycleDFS(int src, vector<bool> &vis, vector<bool> &recPath, vector<vector<int>>& adj){
         vis[src] = true;
         recPath[src] = true;
 
-        for(int i = 0; i < edges.size(); i++){
-            int v = edges[i][0];
-            int u = edges[i][1];
-
-            if(u == src){
-                if(!vis[v]){
-                    if(isCycleDFS(v, vis, recPath, edges)){
-                        return true;
-                    }
-                }
-                else if(recPath[v]){
-                    return true;
-                }
+        for(int v : adj[src]){
+            if(!vis[v]){
+                if(isCycleDFS(v, vis, recPath, adj)) return true;
             }
-        } 
+            else if(recPath[v]){
+                return true;
+            }
+        }
+
         recPath[src] = false;
         return false;
     }
-    // void topologicalSort(int src, vector<bool> &vis, stack<int> &s, vector<vector<int>>& edges){
-    //     vis[src] = true;
-
-    //     for(int i = 0; i < edges.size(); i++){
-    //         int v = edges[i][0];
-    //         int u = edges[i][1];
-
-    //         if(u == src){
-    //             if(!vis[v]){
-    //                 topologicalSort(v, vis, s, edges);
-    //             }
-    //         }
-    //     }
-
-    //     s.push(src);
-    // }
     vector<int> findOrder(int n, vector<vector<int>>& edges) {
+        // Adjcancey list && indgree calculation
+        vector<int> indegree(n, 0); 
+        vector<vector<int>> adj(n);
+
+        for(int i = 0; i < edges.size(); i++){ 
+            int v = edges[i][0];
+            int u = edges[i][1];
+
+            adj[u].push_back(v);
+            indegree[v]++;
+        }
+        
+        // Cycle Detection
         vector<bool> vis(n, false);
         vector<bool> recPath(n, false);
-        vector<int> ans;
 
         for(int i = 0; i < n; i++){
             if(!vis[i]){
-                if(isCycleDFS(i, vis, recPath, edges)){
-                    return ans;
+                if(isCycleDFS(i, vis, recPath, adj)){
+                    return {};
                 }
             }
         }
 
-        // Topological Sorted Order 
-        vector<int> indegree(n, 0);
-
-        for(int i = 0; i < edges.size(); i++){
-            int v = edges[i][0];
-            indegree[v]++;
-        
-        }
-         
+        // Topological Sorting
         queue<int> q;
+        vector<int> ans;
         
         for(int i = 0; i < n; i++){
             if(indegree[i] == 0){
@@ -73,15 +56,10 @@ public:
             q.pop();
             ans.push_back(curr);
             
-            for(int i = 0; i < edges.size(); i++){
-                int v = edges[i][0];
-                int u = edges[i][1];
-
-                if(u == curr){
-                    indegree[v]--;
-                        if(indegree[v] == 0){
-                            q.push(v);
-                        }
+            for(int v : adj[curr]){
+                indegree[v]--;
+                if(indegree[v] == 0){
+                    q.push(v);
                 }
             }
         }
