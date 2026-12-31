@@ -22,22 +22,22 @@ public:
         recPath[src] = false;
         return false;
     }
-    void topologicalSort(int src, vector<bool> &vis, stack<int> &s, vector<vector<int>>& edges){
-        vis[src] = true;
+    // void topologicalSort(int src, vector<bool> &vis, stack<int> &s, vector<vector<int>>& edges){
+    //     vis[src] = true;
 
-        for(int i = 0; i < edges.size(); i++){
-            int v = edges[i][0];
-            int u = edges[i][1];
+    //     for(int i = 0; i < edges.size(); i++){
+    //         int v = edges[i][0];
+    //         int u = edges[i][1];
 
-            if(u == src){
-                if(!vis[v]){
-                    topologicalSort(v, vis, s, edges);
-                }
-            }
-        }
+    //         if(u == src){
+    //             if(!vis[v]){
+    //                 topologicalSort(v, vis, s, edges);
+    //             }
+    //         }
+    //     }
 
-        s.push(src);
-    }
+    //     s.push(src);
+    // }
     vector<int> findOrder(int n, vector<vector<int>>& edges) {
         vector<bool> vis(n, false);
         vector<bool> recPath(n, false);
@@ -52,19 +52,39 @@ public:
         }
 
         // Topological Sorted Order 
-        stack<int> s;
-        vis.assign(n, false);
+        vector<int> indegree(n, 0);
+
+        for(int i = 0; i < edges.size(); i++){
+            int v = edges[i][0];
+            indegree[v]++;
+        
+        }
+         
+        queue<int> q;
+        
         for(int i = 0; i < n; i++){
-            if(!vis[i]){
-                topologicalSort(i, vis, s, edges);
+            if(indegree[i] == 0){
+                q.push(i);
             }
         }
 
-        while(s.size() > 0){
-            ans.push_back(s.top());
-            s.pop();
+        while(q.size() > 0){
+            int curr = q.front();
+            q.pop();
+            ans.push_back(curr);
+            
+            for(int i = 0; i < edges.size(); i++){
+                int v = edges[i][0];
+                int u = edges[i][1];
+
+                if(u == curr){
+                    indegree[v]--;
+                        if(indegree[v] == 0){
+                            q.push(v);
+                        }
+                }
+            }
         }
-        
         return ans;
     }
 };
