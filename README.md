@@ -65,6 +65,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/aritik755/LeetCode-DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1020-number-of-enclaves](https://github.com/aritik755/LeetCode-DSA/tree/master/1020-number-of-enclaves) |
 | [1051-height-checker](https://github.com/aritik755/LeetCode-DSA/tree/master/1051-height-checker) |
+| [1254-number-of-closed-islands](https://github.com/aritik755/LeetCode-DSA/tree/master/1254-number-of-closed-islands) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/aritik755/LeetCode-DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aritik755/LeetCode-DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/aritik755/LeetCode-DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -581,6 +582,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0733-flood-fill](https://github.com/aritik755/LeetCode-DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/aritik755/LeetCode-DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/aritik755/LeetCode-DSA/tree/master/1020-number-of-enclaves) |
+| [1254-number-of-closed-islands](https://github.com/aritik755/LeetCode-DSA/tree/master/1254-number-of-closed-islands) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/aritik755/LeetCode-DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1672-richest-customer-wealth](https://github.com/aritik755/LeetCode-DSA/tree/master/1672-richest-customer-wealth) |
 | [2643-row-with-maximum-ones](https://github.com/aritik755/LeetCode-DSA/tree/master/2643-row-with-maximum-ones) |
@@ -601,6 +603,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0547-number-of-provinces](https://github.com/aritik755/LeetCode-DSA/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/aritik755/LeetCode-DSA/tree/master/0695-max-area-of-island) |
 | [1020-number-of-enclaves](https://github.com/aritik755/LeetCode-DSA/tree/master/1020-number-of-enclaves) |
+| [1254-number-of-closed-islands](https://github.com/aritik755/LeetCode-DSA/tree/master/1254-number-of-closed-islands) |
 | [1584-min-cost-to-connect-all-points](https://github.com/aritik755/LeetCode-DSA/tree/master/1584-min-cost-to-connect-all-points) |
 ## Greedy
 |  |
@@ -681,6 +684,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0787-cheapest-flights-within-k-stops](https://github.com/aritik755/LeetCode-DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1020-number-of-enclaves](https://github.com/aritik755/LeetCode-DSA/tree/master/1020-number-of-enclaves) |
 | [1192-critical-connections-in-a-network](https://github.com/aritik755/LeetCode-DSA/tree/master/1192-critical-connections-in-a-network) |
+| [1254-number-of-closed-islands](https://github.com/aritik755/LeetCode-DSA/tree/master/1254-number-of-closed-islands) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/aritik755/LeetCode-DSA/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/aritik755/LeetCode-DSA/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Binary Tree
@@ -736,6 +740,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0787-cheapest-flights-within-k-stops](https://github.com/aritik755/LeetCode-DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/aritik755/LeetCode-DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/aritik755/LeetCode-DSA/tree/master/1020-number-of-enclaves) |
+| [1254-number-of-closed-islands](https://github.com/aritik755/LeetCode-DSA/tree/master/1254-number-of-closed-islands) |
 ## String Matching
 |  |
 | ------- |
