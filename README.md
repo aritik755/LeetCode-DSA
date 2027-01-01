@@ -62,6 +62,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0994-rotting-oranges](https://github.com/aritik755/LeetCode-DSA/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/aritik755/LeetCode-DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/aritik755/LeetCode-DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1020-number-of-enclaves](https://github.com/aritik755/LeetCode-DSA/tree/master/1020-number-of-enclaves) |
 | [1051-height-checker](https://github.com/aritik755/LeetCode-DSA/tree/master/1051-height-checker) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/aritik755/LeetCode-DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aritik755/LeetCode-DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -577,6 +578,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/aritik755/LeetCode-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0733-flood-fill](https://github.com/aritik755/LeetCode-DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/aritik755/LeetCode-DSA/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/aritik755/LeetCode-DSA/tree/master/1020-number-of-enclaves) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/aritik755/LeetCode-DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1672-richest-customer-wealth](https://github.com/aritik755/LeetCode-DSA/tree/master/1672-richest-customer-wealth) |
 | [2643-row-with-maximum-ones](https://github.com/aritik755/LeetCode-DSA/tree/master/2643-row-with-maximum-ones) |
@@ -595,6 +597,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0130-surrounded-regions](https://github.com/aritik755/LeetCode-DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/aritik755/LeetCode-DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/aritik755/LeetCode-DSA/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/aritik755/LeetCode-DSA/tree/master/1020-number-of-enclaves) |
 | [1584-min-cost-to-connect-all-points](https://github.com/aritik755/LeetCode-DSA/tree/master/1584-min-cost-to-connect-all-points) |
 ## Greedy
 |  |
@@ -672,6 +675,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0733-flood-fill](https://github.com/aritik755/LeetCode-DSA/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/aritik755/LeetCode-DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aritik755/LeetCode-DSA/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1020-number-of-enclaves](https://github.com/aritik755/LeetCode-DSA/tree/master/1020-number-of-enclaves) |
 | [1192-critical-connections-in-a-network](https://github.com/aritik755/LeetCode-DSA/tree/master/1192-critical-connections-in-a-network) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/aritik755/LeetCode-DSA/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/aritik755/LeetCode-DSA/tree/master/1325-delete-leaves-with-a-given-value) |
@@ -726,6 +730,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0783-minimum-distance-between-bst-nodes](https://github.com/aritik755/LeetCode-DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aritik755/LeetCode-DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/aritik755/LeetCode-DSA/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/aritik755/LeetCode-DSA/tree/master/1020-number-of-enclaves) |
 ## String Matching
 |  |
 | ------- |
