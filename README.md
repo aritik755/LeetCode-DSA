@@ -48,6 +48,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0540-single-element-in-a-sorted-array](https://github.com/aritik755/LeetCode-DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aritik755/LeetCode-DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/aritik755/LeetCode-DSA/tree/master/0682-baseball-game) |
+| [0695-max-area-of-island](https://github.com/aritik755/LeetCode-DSA/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/aritik755/LeetCode-DSA/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/aritik755/LeetCode-DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/aritik755/LeetCode-DSA/tree/master/0733-flood-fill) |
@@ -576,6 +577,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0130-surrounded-regions](https://github.com/aritik755/LeetCode-DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/aritik755/LeetCode-DSA/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/aritik755/LeetCode-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0695-max-area-of-island](https://github.com/aritik755/LeetCode-DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/aritik755/LeetCode-DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/aritik755/LeetCode-DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/aritik755/LeetCode-DSA/tree/master/1020-number-of-enclaves) |
@@ -597,6 +599,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0130-surrounded-regions](https://github.com/aritik755/LeetCode-DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/aritik755/LeetCode-DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/aritik755/LeetCode-DSA/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/aritik755/LeetCode-DSA/tree/master/0695-max-area-of-island) |
 | [1020-number-of-enclaves](https://github.com/aritik755/LeetCode-DSA/tree/master/1020-number-of-enclaves) |
 | [1584-min-cost-to-connect-all-points](https://github.com/aritik755/LeetCode-DSA/tree/master/1584-min-cost-to-connect-all-points) |
 ## Greedy
@@ -672,6 +675,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0547-number-of-provinces](https://github.com/aritik755/LeetCode-DSA/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/aritik755/LeetCode-DSA/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/aritik755/LeetCode-DSA/tree/master/0662-maximum-width-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/aritik755/LeetCode-DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/aritik755/LeetCode-DSA/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/aritik755/LeetCode-DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aritik755/LeetCode-DSA/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -726,6 +730,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0404-sum-of-left-leaves](https://github.com/aritik755/LeetCode-DSA/tree/master/0404-sum-of-left-leaves) |
 | [0547-number-of-provinces](https://github.com/aritik755/LeetCode-DSA/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/aritik755/LeetCode-DSA/tree/master/0662-maximum-width-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/aritik755/LeetCode-DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/aritik755/LeetCode-DSA/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/aritik755/LeetCode-DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aritik755/LeetCode-DSA/tree/master/0787-cheapest-flights-within-k-stops) |
