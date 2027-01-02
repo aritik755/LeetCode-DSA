@@ -10,6 +10,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0015-3sum](https://github.com/aritik755/LeetCode-DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aritik755/LeetCode-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/aritik755/LeetCode-DSA/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/aritik755/LeetCode-DSA/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/aritik755/LeetCode-DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aritik755/LeetCode-DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/aritik755/LeetCode-DSA/tree/master/0035-search-insert-position) |
@@ -142,6 +143,7 @@ Welcome to my **LeetCode Solutions** repository! This repository contains my sol
 | [0019-remove-nth-node-from-end-of-list](https://github.com/aritik755/LeetCode-DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aritik755/LeetCode-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/aritik755/LeetCode-DSA/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/aritik755/LeetCode-DSA/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/aritik755/LeetCode-DSA/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/aritik755/LeetCode-DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/aritik755/LeetCode-DSA/tree/master/0086-partition-list) |
